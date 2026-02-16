@@ -1,0 +1,2 @@
+-- Optional init for local Postgres (e.g. extensions)
+-- CREATE EXTENSION IF NOT EXISTS "uuid-ossp";

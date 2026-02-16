@@ -1,0 +1,9 @@
+{
+  "name": "@kodnest/config",
+  "private": true,
+  "main": "./src/env.ts",
+  "scripts": {
+    "build": "echo \"No build yet\"",
+    "lint": "echo \"Lint placeholder\""
+  }
+}

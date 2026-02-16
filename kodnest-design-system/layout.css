@@ -1,0 +1,104 @@
+/**
+ * KodNest Premium Build System — Global Layout
+ * [Top Bar] → [Context Header] → [Workspace + Panel] → [Proof Footer]
+ */
+
+@import "./tokens.css";
+
+/* ——— App shell ——— */
+.kn-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ——— Top Bar ——— */
+.kn-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--kn-space-sm) var(--kn-space-md);
+  border-bottom: var(--kn-card-border);
+  background: var(--kn-bg);
+}
+
+.kn-topbar__project {
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body-size);
+  font-weight: 500;
+  color: var(--kn-text);
+}
+
+.kn-topbar__progress {
+  font-size: var(--kn-body-size);
+  color: var(--kn-text-muted);
+}
+
+.kn-topbar__status {
+  /* Badge styled in components.css */
+}
+
+/* ——— Context Header ——— */
+.kn-context-header {
+  padding: var(--kn-space-lg) var(--kn-space-md) var(--kn-space-md);
+}
+
+.kn-context-header .kn-heading {
+  margin-bottom: var(--kn-space-xs);
+}
+
+.kn-context-header .kn-heading-sub {
+  margin: 0;
+}
+
+/* ——— Main content: Workspace (70%) + Panel (30%) ——— */
+.kn-main {
+  display: flex;
+  flex: 1;
+  gap: var(--kn-space-md);
+  padding: var(--kn-space-md);
+  align-items: flex-start;
+}
+
+.kn-workspace {
+  flex: 0 1 70%;
+  min-width: 0;
+}
+
+.kn-panel {
+  flex: 0 0 30%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--kn-space-sm);
+}
+
+/* ——— Proof Footer (persistent bottom) ——— */
+.kn-proof-footer {
+  padding: var(--kn-space-sm) var(--kn-space-md);
+  border-top: var(--kn-card-border);
+  background: var(--kn-bg);
+}
+
+.kn-proof-footer__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--kn-space-md);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.kn-proof-footer__item {
+  display: flex;
+  align-items: center;
+  gap: var(--kn-space-xs);
+  font-size: var(--kn-body-size);
+  color: var(--kn-text);
+}
+
+.kn-proof-footer__item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--kn-accent);
+}

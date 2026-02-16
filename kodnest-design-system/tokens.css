@@ -1,0 +1,50 @@
+/**
+ * KodNest Premium Build System — Design Tokens
+ * Maximum 4 colors. No gradients, no glassmorphism, no neon.
+ * Spacing: 8px scale only. Transitions: 150–200ms ease-in-out.
+ */
+
+:root {
+  /* ——— Color (4 only) ——— */
+  --kn-bg: #F7F6F3;
+  --kn-text: #111111;
+  --kn-accent: #8B0000;
+  --kn-success: #3D5C4A;
+  --kn-warning: #8B6914;
+
+  /* Semantic aliases (same palette) */
+  --kn-text-muted: #4A4A4A;
+  --kn-border: #D4D2CE;
+  --kn-border-focus: #8B0000;
+
+  /* ——— Spacing (scale only: 8, 16, 24, 40, 64) ——— */
+  --kn-space-xs: 8px;
+  --kn-space-sm: 16px;
+  --kn-space-md: 24px;
+  --kn-space-lg: 40px;
+  --kn-space-xl: 64px;
+
+  /* ——— Typography ——— */
+  --kn-font-serif: "Georgia", "Times New Roman", serif;
+  --kn-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --kn-heading-size: 2.25rem;   /* 36px — large, confident */
+  --kn-heading-line: 1.25;
+  --kn-heading-spacing: 0.02em;
+
+  --kn-body-size: 1rem;        /* 16px base */
+  --kn-body-size-lg: 1.125rem; /* 18px */
+  --kn-body-line: 1.6;
+  --kn-body-line-lg: 1.8;
+  --kn-text-max-width: 720px;
+
+  /* ——— Transitions (150–200ms, ease-in-out, no bounce) ——— */
+  --kn-duration: 180ms;
+  --kn-ease: ease-in-out;
+
+  /* ——— Components ——— */
+  --kn-radius: 6px;
+  --kn-input-border: 1px solid var(--kn-border);
+  --kn-input-focus: 1px solid var(--kn-border-focus);
+  --kn-card-border: 1px solid var(--kn-border);
+}

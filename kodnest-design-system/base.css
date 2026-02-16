@@ -1,0 +1,57 @@
+/**
+ * KodNest Premium Build System — Base & Typography
+ * Clean sans body, serif headings. No decorative fonts. No random sizes.
+ */
+
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background: var(--kn-bg);
+  color: var(--kn-text);
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body-size);
+  line-height: var(--kn-body-line);
+}
+
+/* Headings — serif, large, generous spacing */
+h1, h2, .kn-heading {
+  font-family: var(--kn-font-serif);
+  font-size: var(--kn-heading-size);
+  line-height: var(--kn-heading-line);
+  letter-spacing: var(--kn-heading-spacing);
+  font-weight: 600;
+  margin: 0 0 var(--kn-space-sm) 0;
+}
+
+.kn-heading-sub {
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body-size-lg);
+  line-height: var(--kn-body-line-lg);
+  color: var(--kn-text-muted);
+  margin: 0;
+  max-width: var(--kn-text-max-width);
+}
+
+/* Text blocks — max 720px */
+.kn-prose {
+  max-width: var(--kn-text-max-width);
+  font-size: var(--kn-body-size);
+  line-height: var(--kn-body-line);
+}
+
+.kn-prose-lg {
+  font-size: var(--kn-body-size-lg);
+  line-height: var(--kn-body-line-lg);
+}

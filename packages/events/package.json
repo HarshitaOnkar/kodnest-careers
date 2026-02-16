@@ -1,0 +1,9 @@
+{
+  "name": "@kodnest/events",
+  "private": true,
+  "main": "./src/outbox.ts",
+  "scripts": {
+    "build": "echo \"No build yet\"",
+    "lint": "echo \"Lint placeholder\""
+  }
+}

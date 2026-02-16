@@ -1,0 +1,8 @@
+{
+  "name": "@kodnest/modules",
+  "private": true,
+  "scripts": {
+    "build": "echo \"No build yet\"",
+    "lint": "echo \"Lint placeholder\""
+  }
+}

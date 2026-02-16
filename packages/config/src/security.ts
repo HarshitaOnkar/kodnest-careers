@@ -1,0 +1,2 @@
+// Security config. Placeholder.
+export {};

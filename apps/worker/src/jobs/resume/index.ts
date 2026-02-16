@@ -1,0 +1,2 @@
+// Job: resume. Placeholder.
+export {};
